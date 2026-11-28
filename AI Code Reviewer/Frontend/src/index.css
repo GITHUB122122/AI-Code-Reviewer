@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #050506;
+  color-scheme: light dark;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+main .left,
+main .right {
+  height: 100%;
+  flex: 1 1 50%;
+  border-radius: 0.7rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+main .left {
+  background-color: #0a0a0a;
+  position: relative;
+  border: 1px solid #1a1a1a;
+}
+
+main .left .code {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  border-radius: 0.7rem;
+  background-color: #0c0c0c;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+main .left .review {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 0.7rem;
+  transition: background-color 0.25s, color 0.25s;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+main .left .review:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+main .right {
+  background-color: #1a1a1a;
+  padding: 1.5rem 2rem;
+  font-size: 1.5rem;
+  overflow: auto;
+  border: 1px solid #1a1a1a;
+  border-radius: 0.7rem;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  main {
+    flex-direction: column;
+  }
+
+  main .left,
+  main .right {
+    flex: 1 1 100%;
+  }
+
+  main .review {
+    position: static;
+    width: 100%;
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 1rem;
+  }
+
+  main .right {
+    font-size: 1.25rem;
+    padding: 1rem;
+  }
+
+  main .left .code {
+    padding: 1rem;
+  }
+
+  main .review {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+  }
+}
